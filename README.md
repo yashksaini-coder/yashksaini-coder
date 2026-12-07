@@ -1,44 +1,42 @@
-<!-- 
-<div align="center">
+## Yash Kumar Saini
 
-# 👨‍💻 Telling the machines what to do
+I build backend and peer-to-peer systems in Python and Rust. Most of what I ship lands in other people's repositories: libp2p implementations, SRE tooling, and whatever I am learning in public that month.
 
+- **Now:** transports, DHT hardening and interop across [py-libp2p](https://github.com/libp2p/py-libp2p) and [dotnet-libp2p](https://github.com/NethermindEth/dotnet-libp2p)
+- **Also:** integrations for [opensre](https://github.com/Tracer-Cloud/opensre), an open-source toolkit for AI SRE agents
+- **Stack:** Python, Rust, TypeScript, C/C++
+- **Writing:** a running dev log on [DEV](https://dev.to/yashksaini)
 
-![GitBanner](./assets/gitbanner.png)
+### upstream
 
-</div>
+- **[libp2p/py-libp2p](https://github.com/libp2p/py-libp2p)** - Kademlia hardening: IP subnet diversity in k-buckets ([#1399](https://github.com/libp2p/py-libp2p/pull/1399)), configurable table-wide subnet limits ([#1442](https://github.com/libp2p/py-libp2p/pull/1442)). WebRTC transport work.
+- **[NethermindEth/dotnet-libp2p](https://github.com/NethermindEth/dotnet-libp2p)** - WebRTC Direct v2 and cross-stack interop.
+- **[Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)** - integrations that let the CLI work across platforms.
 
+### projects
 
-### Hi there 👋, I'm **Open Source Developer**!
-
-Building in public, share what I'm working on and learning. Currently learning about AI, ML, LLMs, RAG, System Design, DevOps, Web3, and more on low-level programming such as C, C++, and Rust.
-
-Where I'm not working, I'm reading books and writing blogs, playing games is my thing, Grinding the burnout away.
-
-## [![wakatime](https://wakatime.com/badge/user/9a827e04-5df8-4525-ace8-e88326bbf87a.svg)](https://wakatime.com/@9a827e04-5df8-4525-ace8-e88326bbf87a) | [Bounty 103$](https://x.com/yash_k_saini/status/1886322902573715709) | [Bounty 81$](https://x.com/0xCracked_dev/status/1951544807316201622) | [Bounty 7$](https://x.com/yash_k_saini/status/1883502087688073345) |
+- **[Rustlens](https://github.com/yashksaini-coder/Rustlens)** - terminal UI for browsing a Rust codebase: functions, structs, enums, traits. `cargo install rustlens`
+- **[kad-eclipse-testbed](https://github.com/yashksaini-coder/kad-eclipse-testbed)** - empirical eclipse-attack testbed for rust-libp2p Kademlia. Measures how cheap targeted ID grinding is and whether subnet-diversity caps help.
+- **[GitBanner](https://github.com/yashksaini-coder/GitBanner)** - GitHub Action that renders the card below. Counts merged PRs, reviews and resolved issues in other people's repos, not stars on your own.
+- **[Cairn](https://github.com/yashksaini-coder/Cairn)** - a recipient's spoken confirmation releases donor funds held in Solana escrow. Rust workspace: program, core, API, CLI.
+- **[Kleos](https://github.com/yashksaini-coder/Kleos)** - CLI for MindsDB knowledge bases.
 
 ---
 
-[![Social Dev.to](https://skillicons.dev/icons?i=devto)](https://dev.to/@yashksaini)
-[![Social Linkedin](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/yashksaini)
-[![Social X.com](https://skillicons.dev/icons?i=twitter)](https://x.com/0xCracked_dev)
-[![Social Instagram](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/yashksaini.codes/)
+### proof of work
 
+[![GitBanner: open source contribution stats](./assets/gitbanner.png)](https://github.com/yashksaini-coder/GitBanner)
 
-## 📝 What I've done
----
+Refreshed daily by GitBanner.
 
-- Participated in ***[Kaggle](https://www.kaggle.com/yashsaini007)*** competitions (Competitions Contributor)
-- Participated & won 5+ hackathons
-- Built Python Packages during OSS events
-- Writing blogs on **[Dev.to](https://dev.to/@yashksaini)** about my experiences and learnings
+### wins
 
--->
+- **[Cairn](https://github.com/yashksaini-coder/Cairn)** - DEV Weekend Challenge, Generosity Edition: prize winner, $200 (2026)
+- **[DevNotion](https://dev.to/yashksaini/i-revived-devnotion-multi-agent-blog-workflow-and-finally-perfected-it-411p)** - Notion MCP Challenge: $500 (2026)
+- **[Kleos](https://dev.to/yashksaini/kleos-cli-mindsdb-knowledge-base-supercharged-1a83)** - MindsDB Creator Quest: 7th place, $81 (2025)
+- **[CodeChatter-v2](https://github.com/yashksaini-coder/CodeChatter-v2)** - Daytona Creator Quest: 4th place, $102 (2024)
 
-<br>
-<!-- <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" /> -->
-
-<!-- ## 📚 Latest Blog Posts -->
+### latest writing
 
 <!-- BLOG-POST-LIST:START -->
 - [Dev log # 33 Hole-punching, CI firefighting, and the quest for p2p interop](https://dev.to/yashksaini/dev-log-33-hole-punching-ci-firefighting-and-the-quest-for-p2p-interop-1c8b)
@@ -49,35 +47,14 @@ Where I'm not working, I'm reading books and writing blogs, playing games is my 
 - [Dev log # 30 Plumbing the depths of libp2p: A multi-language maintenance week](https://dev.to/yashksaini/dev-log-30-plumbing-the-depths-of-libp2p-a-multi-language-maintenance-week-356b)
 <!-- BLOG-POST-LIST:END -->
 
-<!-- Youtube video sections -->
-
-<!-- ### 📺 Latest YouTube Videos -->
-
 <!-- BEGIN YOUTUBE-CARDS -->
 
 <!-- END YOUTUBE-CARDS -->
 
-<!-- <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
+---
 
-
-[![An image of @yashksainicoder's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/yashksainicoder)](https://holopin.io/@yashksainicoder) -->
-
-<!-- Support Me Here -->
-
-<!-- # <img src="https://user-images.githubusercontent.com/74038190/216112957-034e1f8b-5468-4857-8512-9cd2bac35bb6.png" alt="Handshake" width="40" /> Sponsor me -->
-
-<br>
-
-<!-- <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
- -->
-
-<!-- <img src="./assets/stats.png" alt="yashksaini-coder" /> -->
-
-<!-- sponsors -->
-
-<!-- <div align="center">
-  <a href="https://github.com/sponsors/yashksaini-coder"><img src="https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=#EA4AAA" /></a>
-  <a href="https://buymeacoffee.com/yashksaini"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" /></a>
-  </a>
-</div> -->
-
+[![Portfolio](https://img.shields.io/badge/portfolio-yashksaini.vercel.app-0d1117?style=flat-square)](https://yashksaini.vercel.app)
+[![X](https://img.shields.io/badge/x-@0xcrackedDev-0d1117?style=flat-square)](https://x.com/0xcrackedDev)
+[![LinkedIn](https://img.shields.io/badge/linkedin-yashksaini-0d1117?style=flat-square)](https://www.linkedin.com/in/yashksaini)
+[![DEV](https://img.shields.io/badge/dev.to-yashksaini-0d1117?style=flat-square)](https://dev.to/yashksaini)
+[![Book a call](https://img.shields.io/badge/cal.com-book_a_call-0d1117?style=flat-square)](https://cal.com/yashksaini)
