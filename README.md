@@ -23,12 +23,6 @@ I build backend and peer-to-peer systems in Python and Rust. Most of what I ship
 
 ---
 
-### proof of work
-
-[![GitBanner: open source contribution stats](./assets/gitbanner.png)](https://github.com/yashksaini-coder/GitBanner)
-
-Refreshed daily by GitBanner.
-
 ### wins
 
 - **[Cairn](https://github.com/yashksaini-coder/Cairn)** - DEV Weekend Challenge, Generosity Edition: prize winner, $200 (2026)
