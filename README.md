@@ -2,24 +2,33 @@
 
 I build backend and peer-to-peer systems in Python and Rust. Most of what I ship lands in other people's repositories: libp2p implementations, SRE tooling, and whatever I am learning in public that month.
 
-- **Now:** transports, DHT hardening and interop across [py-libp2p](https://github.com/libp2p/py-libp2p) and [dotnet-libp2p](https://github.com/NethermindEth/dotnet-libp2p)
+- **Now:** transports, DHT hardening and interop across [py-libp2p](https://github.com/libp2p/py-libp2p), [dotnet-libp2p](https://github.com/NethermindEth/dotnet-libp2p) and [minip2p](https://github.com/deepso7/minip2p)
 - **Also:** integrations for [opensre](https://github.com/Tracer-Cloud/opensre), an open-source toolkit for AI SRE agents
-- **Stack:** Python, Rust, TypeScript, C/C++
+- **Stack:** Python, Rust, TypeScript, C/C++, plus Go and C# upstream
 - **Writing:** a running dev log on [DEV](https://dev.to/yashksaini)
 
 ### upstream
 
-- **[libp2p/py-libp2p](https://github.com/libp2p/py-libp2p)** - Kademlia hardening: IP subnet diversity in k-buckets ([#1399](https://github.com/libp2p/py-libp2p/pull/1399)), configurable table-wide subnet limits ([#1442](https://github.com/libp2p/py-libp2p/pull/1442)). WebRTC transport work.
-- **[NethermindEth/dotnet-libp2p](https://github.com/NethermindEth/dotnet-libp2p)** - WebRTC Direct v2 and cross-stack interop.
-- **[Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)** - integrations that let the CLI work across platforms.
+- **[libp2p/py-libp2p](https://github.com/libp2p/py-libp2p)** - WebRTC-Direct transport: v1 listener and dialer ([#1449](https://github.com/libp2p/py-libp2p/pull/1449)), v2 flow ([#1459](https://github.com/libp2p/py-libp2p/pull/1459)), ICE-Lite ([#1532](https://github.com/libp2p/py-libp2p/pull/1532)). Kademlia hardening: IP subnet diversity in k-buckets ([#1399](https://github.com/libp2p/py-libp2p/pull/1399)), configurable table-wide subnet limits ([#1442](https://github.com/libp2p/py-libp2p/pull/1442)).
+- **[NethermindEth/dotnet-libp2p](https://github.com/NethermindEth/dotnet-libp2p)** - interoperable WebRTC Direct v2 ([#442](https://github.com/NethermindEth/dotnet-libp2p/pull/442)), Circuit Relay v2 ([#180](https://github.com/NethermindEth/dotnet-libp2p/pull/180)), AutoTLS secure WebSocket addresses ([#507](https://github.com/NethermindEth/dotnet-libp2p/pull/507)), dynamic Yamux windows ([#178](https://github.com/NethermindEth/dotnet-libp2p/pull/178)).
+- **[deepso7/minip2p](https://github.com/deepso7/minip2p)** - a minimal Rust libp2p. Fixed hole punching against rust-libp2p ([#642](https://github.com/deepso7/minip2p/pull/642)); built its relay and hole-punch interop apps ([#629](https://github.com/deepso7/minip2p/pull/629), [#645](https://github.com/deepso7/minip2p/pull/645)).
+- **[libp2p/go-libp2p](https://github.com/libp2p/go-libp2p)** - released resource scopes leaked by connections that close before accept ([#3568](https://github.com/libp2p/go-libp2p/pull/3568)), ran the transport integration tests over circuit relay v2 ([#3584](https://github.com/libp2p/go-libp2p/pull/3584)).
+- **[ipld/py-ipld-dag](https://github.com/ipld/py-ipld-dag)** - spec compliance for the Python IPLD codecs: strict DAG-CBOR ([#64](https://github.com/ipld/py-ipld-dag/pull/64)), DAG-PB ([#68](https://github.com/ipld/py-ipld-dag/pull/68)) and DAG-JSON ([#69](https://github.com/ipld/py-ipld-dag/pull/69)).
+- **[google/agentmesh](https://github.com/google/agentmesh)** - private network for AI agents. Egress inspection metrics ([#1035](https://github.com/google/agentmesh/pull/1035)), a false-clean scan fix ([#1070](https://github.com/google/agentmesh/pull/1070)), safer router enrollment secrets ([#1082](https://github.com/google/agentmesh/pull/1082)).
+- **[Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)** - AI SRE agent toolkit. First version of the interactive terminal ([#591](https://github.com/Tracer-Cloud/opensre/pull/591)) and integrations for MongoDB Atlas, MariaDB, RabbitMQ and VictoriaLogs ([#490](https://github.com/Tracer-Cloud/opensre/pull/490), [#492](https://github.com/Tracer-Cloud/opensre/pull/492), [#615](https://github.com/Tracer-Cloud/opensre/pull/615), [#1144](https://github.com/Tracer-Cloud/opensre/pull/1144)).
+- **[Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder)** - terminal coding agent. Skills system ([#370](https://github.com/Nano-Collective/nanocoder/pull/370)), GitHub Copilot as a provider ([#384](https://github.com/Nano-Collective/nanocoder/pull/384)), saved sessions with `/resume` ([#390](https://github.com/Nano-Collective/nanocoder/pull/390)).
+
+[Every merged PR](https://github.com/search?q=author%3Ayashksaini-coder+is%3Apr+is%3Amerged+-user%3Ayashksaini-coder&type=pullrequests)
 
 ### projects
 
-- **[Rustlens](https://github.com/yashksaini-coder/Rustlens)** - terminal UI for browsing a Rust codebase: functions, structs, enums, traits. `cargo install rustlens`
-- **[kad-eclipse-testbed](https://github.com/yashksaini-coder/kad-eclipse-testbed)** - empirical eclipse-attack testbed for rust-libp2p Kademlia. Measures how cheap targeted ID grinding is and whether subnet-diversity caps help.
-- **[GitBanner](https://github.com/yashksaini-coder/GitBanner)** - GitHub Action that renders the card below. Counts merged PRs, reviews and resolved issues in other people's repos, not stars on your own.
+- **[Rustlens](https://github.com/yashksaini-coder/Rustlens)** - terminal UI for browsing a Rust codebase: types, functions, modules and dependencies. `cargo install rustlens`
+- **[shuntvm](https://github.com/yashksaini-coder/shuntvm)** - math and bitwise expression engine in Rust: a shunting-yard compiler feeding a stack VM. No dependencies, no `unsafe`, and bad input returns a typed error instead of a panic.
+- **[kad-eclipse-testbed](https://github.com/yashksaini-coder/kad-eclipse-testbed)** - measures what an eclipse attack on a Kademlia DHT costs, on rust-libp2p. First result: 19 seconds on one core puts 20 fake identities closer to a chosen key than any honest peer is expected to be.
+- **[luminar](https://github.com/yashksaini-coder/luminar)** - live GossipSub simulator. Inject a Sybil, eclipse or partition attack and watch which ones peer scoring catches.
+- **[Glint](https://github.com/yashksaini-coder/glint)** - type and speak with your eyebrows and your breath. A webcam keyboard for people who can't reliably use their hands or voice.
 - **[Cairn](https://github.com/yashksaini-coder/Cairn)** - a recipient's spoken confirmation releases donor funds held in Solana escrow. Rust workspace: program, core, API, CLI.
-- **[Kleos](https://github.com/yashksaini-coder/Kleos)** - CLI for MindsDB knowledge bases.
+- **[GitBanner](https://github.com/yashksaini-coder/GitBanner)** - GitHub Action that renders a contribution card for your profile. Counts merged PRs, reviews and resolved issues in other people's repos, not stars on your own.
 
 ---
 
