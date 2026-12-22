@@ -42,12 +42,12 @@ I build backend and peer-to-peer systems in Python and Rust. Most of what I ship
 ### latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [My first core dump, caused by one word](https://dev.to/yashksaini/my-first-core-dump-caused-by-one-word-2mpo)
 - [Bridging IPFS and Solana with x402 and USDC payments](https://dev.to/yashksaini/bridging-ipfs-and-solana-with-x402-and-usdc-payments-2ll4)
 - [Dev log # 33 Hole-punching, CI firefighting, and the quest for p2p interop](https://dev.to/yashksaini/dev-log-33-hole-punching-ci-firefighting-and-the-quest-for-p2p-interop-1c8b)
 - [Dev log # 32 Hardening the Mesh: A Week of Interop, Spec Compliance, and p2p Refactors](https://dev.to/yashksaini/dev-log-32-hardening-the-mesh-a-week-of-interop-spec-compliance-and-p2p-refactors-3e3e)
 - [Dev log # 31 Landing WebRTC Direct v2 in .NET and chasing cross-stack interop](https://dev.to/yashksaini/dev-log-31-landing-webrtc-direct-v2-in-net-and-chasing-cross-stack-interop-14o9)
 - [Glint: type and speak with your eyebrows and your breath](https://dev.to/yashksaini/glint-type-and-speak-with-your-eyebrows-and-your-breath-569o)
-- [Devcon 8 Mumbai: Four Days at Ethereum&#39;s Biggest Builder Gathering](https://dev.to/yashksaini/devcon-8-mumbai-four-days-at-ethereums-biggest-builder-gathering-3jn)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- BEGIN YOUTUBE-CARDS -->
