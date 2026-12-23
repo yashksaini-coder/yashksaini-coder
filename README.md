@@ -1,5 +1,7 @@
 ## Yash Kumar Saini
 
+Backend engineer focused on Python, distributed systems and security.
+
 I build backend and peer-to-peer systems in Python and Rust. Most of what I ship lands in other people's repositories: libp2p implementations, SRE tooling, and whatever I am learning in public that month.
 
 - **Now:** transports, DHT hardening and interop across [py-libp2p](https://github.com/libp2p/py-libp2p), [dotnet-libp2p](https://github.com/NethermindEth/dotnet-libp2p) and [minip2p](https://github.com/deepso7/minip2p)
