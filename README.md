@@ -27,9 +27,7 @@ I build backend and peer-to-peer systems in Python and Rust. Most of what I ship
 - **[shuntvm](https://github.com/yashksaini-coder/shuntvm)** - math and bitwise expression engine in Rust: a shunting-yard compiler feeding a stack VM. No dependencies, no `unsafe`, and bad input returns a typed error instead of a panic.
 - **[kad-eclipse-testbed](https://github.com/yashksaini-coder/kad-eclipse-testbed)** - measures what an eclipse attack on a Kademlia DHT costs, on rust-libp2p. First result: 19 seconds on one core puts 20 fake identities closer to a chosen key than any honest peer is expected to be.
 - **[luminar](https://github.com/yashksaini-coder/luminar)** - live GossipSub simulator. Inject a Sybil, eclipse or partition attack and watch which ones peer scoring catches.
-- **[Glint](https://github.com/yashksaini-coder/glint)** - type and speak with your eyebrows and your breath. A webcam keyboard for people who can't reliably use their hands or voice.
 - **[Cairn](https://github.com/yashksaini-coder/Cairn)** - a recipient's spoken confirmation releases donor funds held in Solana escrow. Rust workspace: program, core, API, CLI.
-- **[GitBanner](https://github.com/yashksaini-coder/GitBanner)** - GitHub Action that renders a contribution card for your profile. Counts merged PRs, reviews and resolved issues in other people's repos, not stars on your own.
 
 ---
 
